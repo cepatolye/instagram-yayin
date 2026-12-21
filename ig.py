@@ -66,9 +66,7 @@ def kaydirmali(gorsel_url, aciklama, ai=False):
     """Herkese açık JPEG bağlantılarından (2-20 görsel) kaydırmalı gönderi paylaşır."""
     cocuk = []
     for u in gorsel_url:
-        p = {"image_url": u, "is_carousel_item": "true"}
-        if ai:
-            p["is_ai_generated"] = "true"
+        p = {"image_url": u, "is_carousel_item": "true"}  # yapay zekâ etiketi sadece kapsayıcıya konur
         cocuk.append(istek(f"{IG_ID}/media", p)["id"])
     for c in cocuk:
         bekle(c)
