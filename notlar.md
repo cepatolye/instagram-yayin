@@ -9,3 +9,8 @@
 - Instagram kuralı: kaydırmalıda is_ai_generated yalnız kapsayıcıda (öğelerde hata 2207100).
 - BEKLEYEN FİKİR (Kemal "şimdilik dursun, sonra hatırlat", 21 Ara): "Yorumlara MENÜ yaz, haftalık menüyü DM'den atayım" — yorum→otomatik DM (Meta mesajlaşma izni gerekir, ücretsiz). Takipçi ~200'ü geçince ya da 5 Ocak 2027'den sonra Kemal'e TEK SATIR hatırlat, bir kez.
 - KARAKTERLER: Işıl/Rıfat/Efe pozları karakterler/ klasöründe. Reels'lerde bu aile kullanılacak (Kemal: "jön ve aktristimizi kullan"). Pozlar 2x2 sayfa halinde gelebilir; hücrelere bölüp krem zemini (#F3E9DC) ayıklayarak kullan.
+
+## 22 Aralık 2026 — Kemal kararları
+- Paylaşım saati 12:00 TR (akşam yemeği kararı öğlen verilir; 19:00 geç kalıyor). Görev her sabah 10:41de hazırlar.
+- Sayfa tamamen Claudeda; Kemal sadece izler/eleştirir, onay için bir şey gönderilmez.
+- Rekor: Kocanı kurtar 1.284 izlenme (aile skeci). Yazılı kart Reels 66-123, kaydırmalı 7. Ana format aile skeçleri; pozlar karakterler/ klasöründe.
