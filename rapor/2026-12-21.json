@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-21T19:21+03:00",
+ "zaman": "2026-12-21T19:31+03:00",
  "ben": {
   "id": "122099296977592496",
   "name": "yayinci"
@@ -8,13 +8,13 @@
   "id": "17841480877639396",
   "followers_count": 2,
   "follows_count": 0,
-  "media_count": 5,
+  "media_count": 6,
   "username": "nepisirelimapp"
  },
  "yayin_siniri": {
   "data": [
    {
-    "quota_usage": 1,
+    "quota_usage": 2,
     "config": {
      "quota_total": 100,
      "quota_duration": 86400
@@ -23,6 +23,25 @@
   ]
  },
  "gonderiler": [
+  {
+   "id": "18664256737012271",
+   "caption": "Kocan yine \"fark etmez\" mi dedi? 😅 Al sana bu akşamın 5 cevabı:\n\n1️⃣ Sulu köfte\n2️⃣ Tavuk sote\n3️⃣ Kıymalı ıspanak\n4️⃣ O",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhN6VGQo7fN/",
+   "timestamp": "2026-12-21T16:30:53+0000",
+   "istatistik": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "18510057232128668",
    "caption": "7 akşam, 7 menü 🍲 \"Akşam ne pişirsem?\" sorusuna bir haftalık cevap.\n\n1️⃣ Etli kuru fasulye + mercimek çorbası\n2️⃣ Fırınd",
@@ -163,8 +182,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.facebook.com/v27.0/17841480877639396/insights?metric=reach%2Cprofile_views%2Cwebsite_clicks%2Caccounts_engaged&period=day&metric_type=total_value&since=1797524500&until=1797697300",
-   "next": "https://graph.facebook.com/v27.0/17841480877639396/insights?metric=reach%2Cprofile_views%2Cwebsite_clicks%2Caccounts_engaged&period=day&metric_type=total_value&since=1797870102&until=1798042902"
+   "previous": "https://graph.facebook.com/v27.0/17841480877639396/insights?metric=reach%2Cprofile_views%2Cwebsite_clicks%2Caccounts_engaged&period=day&metric_type=total_value&since=1797525118&until=1797697918",
+   "next": "https://graph.facebook.com/v27.0/17841480877639396/insights?metric=reach%2Cprofile_views%2Cwebsite_clicks%2Caccounts_engaged&period=day&metric_type=total_value&since=1797870720&until=1798043520"
   }
  }
 }
