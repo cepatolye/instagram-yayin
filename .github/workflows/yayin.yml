@@ -1,0 +1,20 @@
+name: Yayın
+on:
+  schedule: [{cron: "7 * * * *"}]   # saat başı (07. dakika)
+  workflow_dispatch:
+permissions: {contents: write}
+concurrency: {group: yayin, cancel-in-progress: false}
+jobs:
+  yayin:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Zamanı gelenleri paylaş
+        env: {IG_TOKEN: "${{ secrets.IG_TOKEN }}"}
+        run: python3 yayin.py
+      - name: Kaydı depoya yaz
+        if: always()
+        run: |
+          git config user.name cepatolye; git config user.email cepatolyeapp@gmail.com
+          git add yayinlandi.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -qm "yayın kaydı" && git push -q)
