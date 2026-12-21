@@ -49,3 +49,32 @@ def reels_yukle(video, aciklama, kapak_ms=None, ai=False, akisa=True):
     else:
         raise RuntimeError("Video işleme zaman aşımı")
     return istek(f"{IG_ID}/media_publish", {"creation_id": cid})["id"]
+
+
+def bekle(cid):
+    for _ in range(60):
+        d = al(cid, fields="status_code,status")
+        if d.get("status_code") == "FINISHED":
+            return
+        if d.get("status_code") in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"Kap işlenemedi: {d}")
+        time.sleep(5)
+    raise RuntimeError("Kap işleme zaman aşımı")
+
+
+def kaydirmali(gorsel_url, aciklama, ai=False):
+    """Herkese açık JPEG bağlantılarından (2-20 görsel) kaydırmalı gönderi paylaşır."""
+    cocuk = []
+    for u in gorsel_url:
+        p = {"image_url": u, "is_carousel_item": "true"}
+        if ai:
+            p["is_ai_generated"] = "true"
+        cocuk.append(istek(f"{IG_ID}/media", p)["id"])
+    for c in cocuk:
+        bekle(c)
+    p = {"media_type": "CAROUSEL", "children": ",".join(cocuk), "caption": aciklama}
+    if ai:
+        p["is_ai_generated"] = "true"
+    cid = istek(f"{IG_ID}/media", p)["id"]
+    bekle(cid)
+    return istek(f"{IG_ID}/media_publish", {"creation_id": cid})["id"]

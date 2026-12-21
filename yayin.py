@@ -1,9 +1,11 @@
 """Kuyruktaki zamanı gelmiş gönderileri paylaşır.
 Her gönderi kuyruk/<ad>/ klasörüdür: meta.json + video.mp4
 meta.json: {"zaman": "2026-12-23T11:00+03:00", "aciklama": "...", "kapak_ms": 0, "ai": true}
+Kaydırmalı gönderi: {"tur": "CAROUSEL", ...} ve klasörde 01.jpg, 02.jpg ... (alfabetik sırayla)
 Paylaşılanlar yayinlandi.json'a yazılır; aynı gönderi iki kez gitmez."""
 import json, os, glob, datetime
-from ig import reels_yukle
+from ig import reels_yukle, kaydirmali
+HAM = "https://raw.githubusercontent.com/cepatolye/instagram-yayin/main/"
 
 TR = datetime.timezone(datetime.timedelta(hours=3))
 simdi = datetime.datetime.now(TR)
@@ -16,9 +18,13 @@ for meta in sorted(glob.glob("kuyruk/*/meta.json")):
     m = json.load(open(meta))
     if datetime.datetime.fromisoformat(m["zaman"]) > simdi:
         continue
-    video = os.path.join(os.path.dirname(meta), m.get("video", "video.mp4"))
+    klasor = os.path.dirname(meta)
     try:
-        gid = reels_yukle(video, m["aciklama"], m.get("kapak_ms"), m.get("ai", False))
+        if m.get("tur") == "CAROUSEL":
+            gorseller = m.get("gorseller") or sorted(os.path.basename(x) for x in glob.glob(f"{klasor}/*.jpg"))
+            gid = kaydirmali([HAM + f"{klasor}/{g}" for g in gorseller], m["aciklama"], m.get("ai", False))
+        else:
+            gid = reels_yukle(os.path.join(klasor, m.get("video", "video.mp4")), m["aciklama"], m.get("kapak_ms"), m.get("ai", False))
         kayit[ad] = {"gonderi": gid, "zaman": simdi.isoformat(timespec="minutes")}
         print("PAYLAŞILDI", ad, gid)
     except Exception as e:
