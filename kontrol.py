@@ -1,5 +1,5 @@
 """Anahtarı ve hesabı doğrular; son gönderilerin istatistiklerini rapor/ klasörüne yazar."""
-import json, datetime
+import json, datetime, os
 from ig import al, IG_ID
 
 cikti = {"zaman": datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=3))).isoformat(timespec="minutes")}
@@ -26,5 +26,6 @@ try:
 except Exception as e:
     cikti["hesap_istatistik"] = str(e)[:300]
 gun = cikti["zaman"][:10]
-json.dump(cikti, open(f"rapor/{gun}.json", "w"), ensure_ascii=False, indent=1)
+os.makedirs("rapor", exist_ok=True)
 print(json.dumps(cikti, ensure_ascii=False, indent=1)[:6000])
+json.dump(cikti, open(f"rapor/{gun}.json", "w"), ensure_ascii=False, indent=1)
