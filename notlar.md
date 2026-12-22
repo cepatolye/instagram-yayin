@@ -35,4 +35,5 @@
 ## 22 Aralık öğleden sonra: yeni pozlar (Google Flow, ücretsiz)
 - Eklendi: isil-liste, isil-eyvah, isil-poset, isil-goz-kirpma (şeffaf zeminli PNG; skec.py artık hazır şeffaf pozu yeniden kesmiyor), sahne-market (Işıl solda), sahne-market-2 (Rıfat solda).
 - "Market faciası" için abur cubur sahnesi artık var. sahne-market tercih edilsin; 2'de raftaki paketler gerçek markayı andırıyor, kullanılacaksa raflar bulanıklaştırılsın.
-- UYARI: eski Rıfat pozlarında (dusunuyor, korkmus, yalvaran, yiyor) sağ gömlek kolu kesimde deliniyor: beyaz gömlek krem zemine karışmış. Yeni Rıfat pozları düz YEŞİL zeminde istenecek, eskiler yenilenecek.
+- Eski Rıfat pozlarında (dusunuyor, korkmus, yalvaran, yiyor, telefon) kesimde delinen sağ gömlek kolu ONARILDI; artık şeffaf PNG. /home/claude/reels/kesik önbelleği varsa sil.
+- Yeni Rıfat pozu istenirken referans-rifat.jpg yüklenir, yeşil zemin + dikey 9:16. 22 Ara'da yatay gelen ilk yeşil sayfalar benzemediği ve küçük olduğu için kullanılmadı.
