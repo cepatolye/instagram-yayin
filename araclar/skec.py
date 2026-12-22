@@ -18,6 +18,11 @@ def kesik(ad):
     p = f"{CACHE}/{ad}.png"
     if os.path.exists(p):
         return Image.open(p)
+    ham = Image.open(f"{KAR}/{ad}.png")
+    if ham.mode == "RGBA" and ham.getextrema()[3][0] == 0:  # hazir seffaf poz: yeniden kesme
+        out = ham.crop(ham.getchannel("A").getbbox())
+        out.save(p)
+        return out
     im = np.asarray(Image.open(f"{KAR}/{ad}.png").convert("RGB")).astype(int)
     d = np.abs(im - np.array([243, 233, 220])).sum(2)
     yakin = d < 28

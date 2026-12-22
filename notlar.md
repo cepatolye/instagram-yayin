@@ -31,3 +31,8 @@
 - 12:00 Reels (Efe aç) zamanında çıkmadı: 15 dk'lık cron (7,22,37,52) 03:15 UTC'den beri HİÇ schedule olayıyla koşmadı. GitHub zamanlayıcısı bu depoda güvenilmez → her sabah çalışmasında 12:15 elle tetikleme görevi kurmaya devam et.
 - Elle tetiklemede rupload (doğrudan yükleme) "ProcessingFailedError" verdi (yeniden kodlama düzeltmedi). ig.py'ye yedek eklendi: rupload hata verirse raw.githubusercontent video_url ile yükler. Bu yolla 12:20'de paylaşıldı (18096590597240674).
 - Kuyruktaki 23-24 Ara videoları 48 kHz, sabit 11,5 sn olarak yeniden kodlandı.
+
+## 22 Aralık öğleden sonra: yeni pozlar (Google Flow, ücretsiz)
+- Eklendi: isil-liste, isil-eyvah, isil-poset, isil-goz-kirpma (şeffaf zeminli PNG; skec.py artık hazır şeffaf pozu yeniden kesmiyor), sahne-market (Işıl solda), sahne-market-2 (Rıfat solda).
+- "Market faciası" için abur cubur sahnesi artık var. sahne-market tercih edilsin; 2'de raftaki paketler gerçek markayı andırıyor, kullanılacaksa raflar bulanıklaştırılsın.
+- UYARI: eski Rıfat pozlarında (dusunuyor, korkmus, yalvaran, yiyor) sağ gömlek kolu kesimde deliniyor: beyaz gömlek krem zemine karışmış. Yeni Rıfat pozları düz YEŞİL zeminde istenecek, eskiler yenilenecek.
