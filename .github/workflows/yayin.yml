@@ -1,6 +1,6 @@
 name: Yayın
 on:
-  schedule: [{cron: "7 * * * *"}]   # saat başı (07. dakika)
+  schedule: [{cron: "7,22,37,52 * * * *"}]   # 15 dk arayla (GitHub saatlik zamanlayıcıyı sık atlıyor)
   workflow_dispatch:
 permissions: {contents: write}
 concurrency: {group: yayin, cancel-in-progress: false}
