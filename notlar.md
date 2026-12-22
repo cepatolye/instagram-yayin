@@ -25,3 +25,8 @@
 - Kullanılan yemekler (2 hafta tekrar yok): yukarıdakiler + 21 Ara listeleri.
 - Zamanlayıcı: son 24 saatte yayin.yml schedule ile yalnız 2 kez koştu (00:59, 06:15 TR). Cron'u 7,22,37,52'ye çektim (15 dk). 12:15'te kendime kontrol görevi kurdum.
 - SONRAKİ DENEME: paylaşım için son karede "etiketle/gönder" daha büyük; 25 Ara'dan itibaren 8-9 sn'lik daha kısa sürüm (4 sahne) dene, Efe aç ile kıyasla. "Market faciası" için abur cubur pozu yok; Canva ile 1 poz denenebilir.
+
+## 22 Aralık 12:15 kontrolü
+- 12:00 Reels (Efe aç) zamanında çıkmadı: 15 dk'lık cron (7,22,37,52) 03:15 UTC'den beri HİÇ schedule olayıyla koşmadı. GitHub zamanlayıcısı bu depoda güvenilmez → her sabah çalışmasında 12:15 elle tetikleme görevi kurmaya devam et.
+- Elle tetiklemede rupload (doğrudan yükleme) "ProcessingFailedError" verdi (yeniden kodlama düzeltmedi). ig.py'ye yedek eklendi: rupload hata verirse raw.githubusercontent video_url ile yükler. Bu yolla 12:20'de paylaşıldı (18096590597240674).
+- Kuyruktaki 23-24 Ara videoları 48 kHz, sabit 11,5 sn olarak yeniden kodlandı.
