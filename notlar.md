@@ -1,5 +1,7 @@
 # Notlar (yönetici defteri)
 
+## KURAL (Kemal, 22 Ara): Her şey Türkçe. Oturumun kapanış yazısı dahil, hiçbir yere İngilizce yazma.
+
 ## 21 Aralık 2026 — başlangıç
 - Gönderiler: "Kocanı kurtar" (Işıl–Rıfat çizgi skeç, Reels, 27 sn): 1.275 izlenme, 5 beğeni, 0 paylaşım/kayıt, 2 takip. "Fark etmez" ve tanıtım Reels'i: ~120. İlk tek kare gönderi: 4 izlenme.
 - İzleyicilerin yarısı ilk 3 sn'de geçiyor; kalan ~%30 sonuna kadar izliyor. Erişimin %67'si Reels sekmesi, %33'ü Keşfet (takipçi değil).
