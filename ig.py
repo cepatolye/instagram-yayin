@@ -27,18 +27,24 @@ def al(yol, **p):
     return istek(yol + ("?" + urllib.parse.urlencode(p) if p else ""))
 
 
-def reels_yukle(video, aciklama, kapak_ms=None, ai=False, akisa=True):
-    """Reels'i sunucuya doğrudan yükler (herkese açık bağlantı gerekmez), yayınlar ve gönderi kimliğini döner."""
-    p = {"media_type": "REELS", "upload_type": "resumable", "caption": aciklama, "share_to_feed": "true" if akisa else "false"}
+def reels_yukle(video, aciklama, kapak_ms=None, ai=False, akisa=True, url=None):
+    """Reels'i sunucuya doğrudan yükler (herkese açık bağlantı gerekmez), yayınlar ve gönderi kimliğini döner.
+    Doğrudan yükleme (rupload) hata verirse ve url verildiyse herkese açık bağlantıdan (video_url) dener."""
+    p = {"media_type": "REELS", "caption": aciklama, "share_to_feed": "true" if akisa else "false"}
     if kapak_ms is not None:
         p["thumb_offset"] = str(int(kapak_ms))
     if ai:
         p["is_ai_generated"] = "true"
-    c = istek(f"{IG_ID}/media", p)
-    cid = c["id"]
-    veri = open(video, "rb").read()
-    istek(f"https://rupload.facebook.com/ig-api-upload/{SURUM}/{cid}", govde=veri, yontem="POST",
-          basliklar={"Authorization": f"OAuth {TOKEN}", "offset": "0", "file_size": str(len(veri))})
+    try:
+        cid = istek(f"{IG_ID}/media", dict(p, upload_type="resumable"))["id"]
+        veri = open(video, "rb").read()
+        istek(f"https://rupload.facebook.com/ig-api-upload/{SURUM}/{cid}", govde=veri, yontem="POST",
+              basliklar={"Authorization": f"OAuth {TOKEN}", "offset": "0", "file_size": str(len(veri))})
+    except RuntimeError as e:
+        if not url:
+            raise
+        print("rupload başarısız, video_url ile deneniyor:", e)
+        cid = istek(f"{IG_ID}/media", dict(p, video_url=url))["id"]
     for _ in range(60):  # en çok ~10 dk işleme bekle
         d = al(cid, fields="status_code,status")
         if d.get("status_code") == "FINISHED":

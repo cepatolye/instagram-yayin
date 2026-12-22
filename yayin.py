@@ -24,7 +24,8 @@ for meta in sorted(glob.glob("kuyruk/*/meta.json")):
             gorseller = m.get("gorseller") or sorted(os.path.basename(x) for x in glob.glob(f"{klasor}/*.jpg"))
             gid = kaydirmali([HAM + f"{klasor}/{g}" for g in gorseller], m["aciklama"], m.get("ai", False))
         else:
-            gid = reels_yukle(os.path.join(klasor, m.get("video", "video.mp4")), m["aciklama"], m.get("kapak_ms"), m.get("ai", False))
+            vid = m.get("video", "video.mp4")
+            gid = reels_yukle(os.path.join(klasor, vid), m["aciklama"], m.get("kapak_ms"), m.get("ai", False), url=HAM + f"{klasor}/{vid}")
         kayit[ad] = {"gonderi": gid, "zaman": simdi.isoformat(timespec="minutes")}
         print("PAYLAŞILDI", ad, gid)
     except Exception as e:
