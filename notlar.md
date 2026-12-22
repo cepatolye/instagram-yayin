@@ -1,6 +1,7 @@
 # Notlar (yönetici defteri)
 
 ## KURAL (Kemal, 22 Ara): Her şey Türkçe. Oturumun kapanış yazısı dahil, hiçbir yere İngilizce yazma.
+## KURAL (Kemal, 22 Ara): Kemal'e "abi" deme, adıyla hitap et: "Kemal".
 
 ## 21 Aralık 2026 — başlangıç
 - Gönderiler: "Kocanı kurtar" (Işıl–Rıfat çizgi skeç, Reels, 27 sn): 1.275 izlenme, 5 beğeni, 0 paylaşım/kayıt, 2 takip. "Fark etmez" ve tanıtım Reels'i: ~120. İlk tek kare gönderi: 4 izlenme.
