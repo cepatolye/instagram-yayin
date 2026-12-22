@@ -46,3 +46,7 @@
 - Kontrol iş akışı: HTTP 400 "API access blocked" (code 200, subcode 5258005). 12:20'deki paylaşım çalışmıştı; engel 12:20-18:43 arasında başladı. Sebep bilinmiyor.
 - Kaynaklara göre bu, uygulamanın tüm çağrılarını kesen bir engel (izin eksiği değil); geliştirici hesabı onayı isteyebilir. Kemal developers.facebook.com'dan bakacak.
 - Engel kalkana kadar API'yi tekrar tekrar deneme, elle tetikleme. 23 Ara çalışmasında ÖNCE bunu kontrol et (tek deneme); sürüyorsa Kemal'e bildir.
+
+## 22 Aralık 19:10: Doğrulama telefondan yapılamadı
+- Facebook kimlik doğrulaması istiyor ("bu cihazda desteklenmiyor"); engelin sebebi büyük ihtimalle bu (kanıtlanmadı). Kemal resmi Facebook uygulamasından ya da bilgisayardan yapacak.
+- Kemal "oldu" demeden API'yi deneme. 23 Ara 12:00'ye kadar çözülmezse gönderiyi Kemal elle yükleyebilir; yüklerse 2026-12-23-1200-telefona-gizli-bakis'i yayinlandi.json'a "elle" diye yaz (çift paylaşım olmasın).
