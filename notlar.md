@@ -41,3 +41,8 @@
 - Flow püf noktası: referans projeye değil istem kutusuna + ile eklenmeli (küçük resim kutuda görünmeli), 9:16, tek poz.
 - Eklendi: rifat-araba (yandan), rifat-araba-on (önden), rifat-cips (yana bakıyor), rifat-cips-2 (bize bakıyor). Kaynakları küçük (756 px yükseklik); tam boy yakın çekim yerine orta boyda kullan.
 - KALAN: rifat-tava (yanık tava, bej önlük). Flow günlük hakkı 22 Ara 15:37'de doldu. Sonra "Market faciası" skeci hazırlanacak: sahne-market + rifat-araba + rifat-cips + isil-liste/isil-eyvah.
+
+## 22 Aralık 18:43: Meta API ENGELİ
+- Kontrol iş akışı: HTTP 400 "API access blocked" (code 200, subcode 5258005). 12:20'deki paylaşım çalışmıştı; engel 12:20-18:43 arasında başladı. Sebep bilinmiyor.
+- Kaynaklara göre bu, uygulamanın tüm çağrılarını kesen bir engel (izin eksiği değil); geliştirici hesabı onayı isteyebilir. Kemal developers.facebook.com'dan bakacak.
+- Engel kalkana kadar API'yi tekrar tekrar deneme, elle tetikleme. 23 Ara çalışmasında ÖNCE bunu kontrol et (tek deneme); sürüyorsa Kemal'e bildir.
