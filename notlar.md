@@ -39,3 +39,5 @@
 - Yeni Rıfat pozu istenirken referans-rifat.jpg yüklenir, yeşil zemin + dikey 9:16. 22 Ara'da yatay gelen ilk yeşil sayfalar benzemediği ve küçük olduğu için kullanılmadı.
 - Eklendi: rifat-sus (parmak ucunda kaçıyor, "sus"). Yeşil zeminli yeni pozlar araclar/yesil.py ile kesilir: python3 araclar/yesil.py girdi.jpg cikti-adi
 - Flow püf noktası: referans projeye değil istem kutusuna + ile eklenmeli (küçük resim kutuda görünmeli), 9:16, tek poz.
+- Eklendi: rifat-araba (yandan), rifat-araba-on (önden), rifat-cips (yana bakıyor), rifat-cips-2 (bize bakıyor). Kaynakları küçük (756 px yükseklik); tam boy yakın çekim yerine orta boyda kullan.
+- KALAN: rifat-tava (yanık tava, bej önlük). Flow günlük hakkı 22 Ara 15:37'de doldu. Sonra "Market faciası" skeci hazırlanacak: sahne-market + rifat-araba + rifat-cips + isil-liste/isil-eyvah.
