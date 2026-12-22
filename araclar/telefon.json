@@ -1,0 +1,8 @@
+{"menu":[[506,"Düğün çorbası"],[49,"Hamsi tava"],[101,"Ayva tatlısı"]],
+"sahneler":[
+{"sure":2.4,"pop":false,"y":330,"kim":[["rifat-telefon",0.28,0.85],["isil-sinirli",0.75,0.85]],"ust":"Telefona bakıp sırıtıyorsa...","yazi":"Kime bakıyorsun sen?!","boy":92,"kuyruk":800},
+{"sure":1.9,"y":520,"kim":[["rifat-korkmus",0.5,0.95]],"yazi":"Şey... kimseye!","boy":96,"kuyruk":540,"sallan":true},
+{"sure":2.0,"y":520,"kim":[["isil-soruyor",0.5,0.95]],"yazi":"Ver bakayım\no telefonu!","boy":96,"kuyruk":540},
+{"sure":2.7,"telefon":true,"yazi":"Ekranda bu varmış:","yazi_y":110,"boy":72},
+{"sure":2.7,"y":300,"kim":[["isil-gulen",0.27,0.8],["rifat-mutlu",0.73,0.8]],"yazi":"Ben hallederim\ndedim ya!","boy":92,"alt":"Ne Pişirelim? Bağlantı profilde","alt_y":1450,"alt_boy":56,"alt2":"Bunu kocana at!","alt2_y":1640}
+]}

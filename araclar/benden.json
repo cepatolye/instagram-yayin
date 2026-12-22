@@ -1,0 +1,8 @@
+{"menu":[[509,"Patates çorbası"],[571,"Karnabahar graten"],[545,"Fırında tarçınlı elma"]],
+"sahneler":[
+{"sure":2.4,"pop":false,"y":330,"kim":[["rifat-mutlu",0.28,0.85],["isil-sasirmis",0.75,0.85]],"ust":"Kocan bunu dediyse kaç:","yazi":"Bu akşam\nyemekler benden!","boy":92,"kuyruk":300},
+{"sure":2.0,"y":520,"kim":[["isil-sasirmis",0.5,0.95]],"yazi":"Sen mi?!\nEkmek alırken bile arıyorsun!","boy":76,"kuyruk":540,"sallan":true},
+{"sure":1.9,"y":520,"kim":[["rifat-dusunuyor",0.5,0.95]],"yazi":"...Ne pişiriyordum ben?","boy":84,"kuyruk":540},
+{"sure":2.7,"telefon":true,"yazi":"Menü Bankası'ndan çektim:","yazi_y":110,"boy":68},
+{"sure":2.7,"y":300,"kim":[["efe-gulen",0.26,0.66],["isil-gulen",0.73,0.8]],"yazi":"Valla bu sefer\nhallettin!","boy":92,"alt":"Ne Pişirelim? Bağlantı profilde","alt_y":1450,"alt_boy":56,"alt2":"Bunu kocana at!","alt2_y":1640}
+]}

@@ -1,0 +1,8 @@
+{"menu":[[504,"Tarhana çorbası"],[513,"Kapuska (kıymalı lahana)"],[570,"Kabak tatlısı"]],
+"sahneler":[
+{"sure":2.4,"pop":false,"y":330,"kim":[["efe-ac",0.28,0.7],["isil-yorgun",0.74,0.85]],"ust":"Öğlen oldu, evde kriz:","yazi":"Anne, akşama ne var?","boy":92,"kuyruk":300},
+{"sure":2.0,"y":520,"kim":[["rifat-yalvaran",0.5,0.95]],"yazi":"Fark etmez...\nama bir şey olsun!","kuyruk":540},
+{"sure":1.9,"y":520,"kim":[["isil-sinirli",0.5,0.95]],"yazi":"Her gün aynı soru!","boy":96,"kuyruk":540,"sallan":true},
+{"sure":2.7,"telefon":true,"yazi":"Ne Pişirelim'e sordum:","yazi_y":110,"boy":72},
+{"sure":2.7,"y":300,"kim":[["efe-mutlu",0.27,0.66],["rifat-yiyor",0.73,0.8]],"yazi":"Menü hazır,\nkriz bitti!","boy":92,"alt":"Ne Pişirelim? Bağlantı profilde","alt_y":1450,"alt_boy":56,"alt2":"Yemeği kim yapıyorsa ona gönder!","alt2_y":1640}
+]}
