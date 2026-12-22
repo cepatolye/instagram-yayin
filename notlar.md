@@ -14,3 +14,12 @@
 - Paylaşım saati 12:00 TR (akşam yemeği kararı öğlen verilir; 19:00 geç kalıyor). Görev her sabah 10:41de hazırlar.
 - Sayfa tamamen Claudeda; Kemal sadece izler/eleştirir, onay için bir şey gönderilmez.
 - Rekor: Kocanı kurtar 1.284 izlenme (aile skeci). Yazılı kart Reels 66-123, kaydırmalı 7. Ana format aile skeçleri; pozlar karakterler/ klasöründe.
+
+## 22 Aralık 2026 sabah (10:41 çalışması)
+- Rapor (04:49): takipçi 4. Kocanı kurtar (gazete/telefon skeci) 1.285 izlenme / 1.195 erişim, 7 beğeni, 0 kayıt/paylaşım. Fark etmez 5 cevap (yazılı kart) 91 izlenme. 7 akşam kaydırmalı 7 izlenme, 0 kayıt → kaydırmalı denemesi kapandı, sonuç: Reels'in ~1/180'i. Toplantı skeci 120, tanıtım 123.
+- Çıkarım: aile skeci yazılı karttan ~10x. Paylaşım ve kayıt hâlâ 0 → sıradaki dert paylaşım. İzlenme başına takip ~2/1.285. İlk 3 sn kalma verisi raporda yok (API vermiyor); kontrol.py'ye ig_reels_avg_watch_time / ig_reels_video_view_total_time eklenebilir mi bak.
+- Kuyruğa kondu (hepsi 11,7 sn, 5 sahne, ses ffmpeg ritim+zil, ai:true, kapak 0. kare): 22 Ara "Efe aç" (Tarhana+Kapuska+Kabak tatlısı), 23 Ara "Telefona gizli bakış" (Düğün çorbası+Hamsi tava+Ayva tatlısı), 24 Ara "Yemekler benden" (Patates çorbası+Karnabahar graten+Fırında tarçınlı elma).
+- Üretim: araclar/skec.py + senaryo json'ları. Pozlar #F3E9DC zeminden kenar-dolgu ile kesiliyor, arka plan bulanık mutfak sahnesi. Yeni skeç = yeni json.
+- Kullanılan yemekler (2 hafta tekrar yok): yukarıdakiler + 21 Ara listeleri.
+- Zamanlayıcı: son 24 saatte yayin.yml schedule ile yalnız 2 kez koştu (00:59, 06:15 TR). Cron'u 7,22,37,52'ye çektim (15 dk). 12:15'te kendime kontrol görevi kurdum.
+- SONRAKİ DENEME: paylaşım için son karede "etiketle/gönder" daha büyük; 25 Ara'dan itibaren 8-9 sn'lik daha kısa sürüm (4 sahne) dene, Efe aç ile kıyasla. "Market faciası" için abur cubur pozu yok; Canva ile 1 poz denenebilir.
