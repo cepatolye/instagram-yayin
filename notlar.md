@@ -50,3 +50,9 @@
 ## 22 Aralık 19:10: Doğrulama telefondan yapılamadı
 - Facebook kimlik doğrulaması istiyor ("bu cihazda desteklenmiyor"); engelin sebebi büyük ihtimalle bu (kanıtlanmadı). Kemal resmi Facebook uygulamasından ya da bilgisayardan yapacak.
 - Kemal "oldu" demeden API'yi deneme. 23 Ara 12:00'ye kadar çözülmezse gönderiyi Kemal elle yükleyebilir; yüklerse 2026-12-23-1200-telefona-gizli-bakis'i yayinlandi.json'a "elle" diye yaz (çift paylaşım olmasın).
+
+## 22 Aralık 20:10: "Efe aç" sonuçları (Instagram uygulamasından, yayından ~8 saat sonra)
+- 1.379 görüntüleme (yeni rekor; Kocanı kurtar 1.285), 1.152 kişi, ort. izlenme 5 sn, geçme oranı %41,6 (tipikten iyi), 4 beğeni, 1 paylaşım, 1 kayıt, 0 takip, 0 yorum.
+- Tutunma: ~4. saniyede yarısı kalıyor, sona ~%13. Kaynak: Reels %73,6, Keşfet %26,1.
+- İzlenme ilk ~3 saatte geldi, sonra düz çizgi.
+- SONRAKİ DENEME (23 Ara sabahı, 12:00'den önce): "Telefona gizli bakış"ı 11,5 sn'den ~8-9 sn'ye indir (araclar/telefon.json: sahneleri kısalt, menü ekranı daha erken gelsin). Takip için son karede "Her gün yeni menü: takip et" yazısı dene.
