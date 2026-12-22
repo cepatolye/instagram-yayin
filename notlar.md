@@ -37,3 +37,5 @@
 - "Market faciası" için abur cubur sahnesi artık var. sahne-market tercih edilsin; 2'de raftaki paketler gerçek markayı andırıyor, kullanılacaksa raflar bulanıklaştırılsın.
 - Eski Rıfat pozlarında (dusunuyor, korkmus, yalvaran, yiyor, telefon) kesimde delinen sağ gömlek kolu ONARILDI; artık şeffaf PNG. /home/claude/reels/kesik önbelleği varsa sil.
 - Yeni Rıfat pozu istenirken referans-rifat.jpg yüklenir, yeşil zemin + dikey 9:16. 22 Ara'da yatay gelen ilk yeşil sayfalar benzemediği ve küçük olduğu için kullanılmadı.
+- Eklendi: rifat-sus (parmak ucunda kaçıyor, "sus"). Yeşil zeminli yeni pozlar araclar/yesil.py ile kesilir: python3 araclar/yesil.py girdi.jpg cikti-adi
+- Flow püf noktası: referans projeye değil istem kutusuna + ile eklenmeli (küçük resim kutuda görünmeli), 9:16, tek poz.
