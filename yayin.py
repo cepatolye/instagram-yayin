@@ -18,6 +18,13 @@ for meta in sorted(glob.glob("kuyruk/*/meta.json")):
     m = json.load(open(meta))
     if datetime.datetime.fromisoformat(m["zaman"]) > simdi:
         continue
+    # Birikme koruması: engel kalkınca eskiler peş peşe gitmesin. Günde 1 gönderi; 36 saati geçen atlanır (tarihi yenilenirse çıkar).
+    if simdi - datetime.datetime.fromisoformat(m["zaman"]) > datetime.timedelta(hours=36):
+        print("ATLANDI (tarihi geçti, meta.json zaman alanını yenile)", ad)
+        continue
+    if any(str(k.get("zaman", ""))[:10] == simdi.date().isoformat() for k in kayit.values()):
+        print("BEKLİYOR (bugün zaten paylaşıldı)", ad)
+        break
     klasor = os.path.dirname(meta)
     try:
         if m.get("tur") == "CAROUSEL":
@@ -31,6 +38,7 @@ for meta in sorted(glob.glob("kuyruk/*/meta.json")):
     except Exception as e:
         hata = True
         print("HATA", ad, e)
+        break
     json.dump(kayit, open("yayinlandi.json", "w"), ensure_ascii=False, indent=1)
 if hata:
     raise SystemExit(1)

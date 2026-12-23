@@ -1,0 +1,874 @@
+{
+ "2026-12-25-1200-ocakta-yemegim-var": {
+  "menu": [
+   [
+    511,
+    "Mantar çorbası"
+   ],
+   [
+    42,
+    "Dana haşlama"
+   ],
+   [
+    94,
+    "Un helvası"
+   ]
+  ],
+  "sahneler": [
+   {
+    "sure": 2.0,
+    "kim": [
+     [
+      "isil-telefon",
+      0.5,
+      0.72
+     ]
+    ],
+    "ust": "Telefonu kapatmanın en eski yolu:",
+    "yazi": "Kapat kapat,\nocakta yemeğim var!",
+    "kuyruk": 0.6
+   },
+   {
+    "sure": 1.6,
+    "kim": [
+     [
+      "efe-gulen",
+      0.5,
+      0.66
+     ]
+    ],
+    "yazi": "Anne, ocak boş ki!",
+    "kuyruk": 0.4,
+    "efekt": "boing"
+   },
+   {
+    "sure": 1.8,
+    "kim": [
+     [
+      "isil-eyvah",
+      0.5,
+      0.76
+     ]
+    ],
+    "yazi": "Daha ne pişireceğimi\nbilmiyorum!",
+    "kuyruk": 0.6,
+    "salla": true,
+    "arka": "gerilim"
+   },
+   {
+    "sure": 1.9,
+    "telefon": true,
+    "yazi": "Neyse ki bu var:",
+    "yazi_y": 165,
+    "boy": 70,
+    "arka": "mutfak"
+   },
+   {
+    "sure": 2.0,
+    "kim": [
+     [
+      "isil-tencere",
+      0.33,
+      0.74
+     ],
+     [
+      "efe-mutlu",
+      0.76,
+      0.56,
+      -110
+     ]
+    ],
+    "yazi": "Şimdi gerçekten\nocakta yemek var!",
+    "arka": "sevinc"
+   }
+  ],
+  "gonder": "Bunu yapan arkadaşına at!"
+ },
+ "2026-12-26-1200-market-faciasi": {
+  "menu": [
+   [
+    1408,
+    "Brokoli çorbası"
+   ],
+   [
+    519,
+    "Etli kuru barbunya"
+   ],
+   [
+    71,
+    "Mevsim salatası"
+   ]
+  ],
+  "sahneler": [
+   {
+    "sure": 2.0,
+    "tam": "sahne-market",
+    "ses": "isil",
+    "ust": "Kocanı tek başına markete yollarsan:",
+    "yazi": "Listede bunlar\nmı vardı?",
+    "boy": 84
+   },
+   {
+    "sure": 1.6,
+    "kim": [
+     [
+      "rifat-cips-2",
+      0.5,
+      0.74
+     ]
+    ],
+    "yazi": "Vardı... sayılır.",
+    "kuyruk": 0.55,
+    "efekt": "boing"
+   },
+   {
+    "sure": 1.7,
+    "kim": [
+     [
+      "isil-sinirli",
+      0.5,
+      0.76
+     ]
+    ],
+    "yazi": "Çorbalık dedim,\nçerezlik demedim!",
+    "kuyruk": 0.6,
+    "salla": true,
+    "arka": "gerilim"
+   },
+   {
+    "sure": 1.9,
+    "telefon": true,
+    "yazi": "Menü de liste de burada:",
+    "yazi_y": 165,
+    "boy": 70,
+    "arka": "mutfak"
+   },
+   {
+    "sure": 2.0,
+    "kim": [
+     [
+      "isil-poset",
+      0.3,
+      0.74
+     ],
+     [
+      "rifat-araba-on",
+      0.74,
+      0.66
+     ]
+    ],
+    "yazi": "Bu sefer\neksiksiz geldi!",
+    "arka": "sevinc"
+   }
+  ],
+  "etiket": [
+   "Çorba",
+   "Ana yemek",
+   "Salata"
+  ],
+  "gonder": "Markete gidecek olana at!"
+ },
+ "2026-12-27-1200-ekmek-alayim-mi": {
+  "menu": [
+   [
+    505,
+    "Terbiyeli tavuk çorbası"
+   ],
+   [
+    52,
+    "Ispanaklı tepsi böreği"
+   ],
+   [
+    73,
+    "Lahana salatası"
+   ]
+  ],
+  "sahneler": [
+   {
+    "sure": 2.0,
+    "kim": [
+     [
+      "rifat-sus",
+      0.5,
+      0.72
+     ]
+    ],
+    "ust": "Mutfaktan kaçmanın 1 numaralı yolu:",
+    "yazi": "Ben bi ekmek\nalayım...",
+    "kuyruk": 0.6
+   },
+   {
+    "sure": 1.6,
+    "kim": [
+     [
+      "isil-sinirli",
+      0.5,
+      0.76
+     ]
+    ],
+    "yazi": "Evde üç ekmek var!",
+    "kuyruk": 0.6,
+    "salla": true,
+    "arka": "gerilim"
+   },
+   {
+    "sure": 1.6,
+    "kim": [
+     [
+      "rifat-korkmus",
+      0.5,
+      0.74
+     ]
+    ],
+    "yazi": "Taze olsun\ndiye be ya...",
+    "kuyruk": 0.55,
+    "efekt": "boing"
+   },
+   {
+    "sure": 1.9,
+    "telefon": true,
+    "yazi": "Kaçma, menü belli:",
+    "yazi_y": 165,
+    "boy": 70,
+    "arka": "mutfak"
+   },
+   {
+    "sure": 2.0,
+    "kim": [
+     [
+      "isil-goz-kirpma",
+      0.3,
+      0.74
+     ],
+     [
+      "rifat-mutlu",
+      0.74,
+      0.7
+     ]
+    ],
+    "konusan": 1,
+    "yazi": "Tamam,\nsalata benden!",
+    "arka": "sevinc"
+   }
+  ],
+  "etiket": [
+   "Çorba",
+   "Ana yemek",
+   "Salata"
+  ],
+  "gonder": "Ekmek almaya kaçana at!"
+ },
+ "2026-12-28-1200-menu-bankasi": {
+  "menu": [
+   [
+    503,
+    "Toyga çorbası"
+   ],
+   [
+    517,
+    "Ekşili köfte"
+   ],
+   [
+    1034,
+    "Kaymaklı cevizli incir"
+   ]
+  ],
+  "sahneler": [
+   {
+    "sure": 1.9,
+    "kim": [
+     [
+      "isil-telefon",
+      0.5,
+      0.72
+     ]
+    ],
+    "ust": "Akşama yemek yok, saat 12:",
+    "yazi": "Bankadan çektim!",
+    "kuyruk": 0.6
+   },
+   {
+    "sure": 1.7,
+    "kim": [
+     [
+      "rifat-korkmus",
+      0.5,
+      0.74
+     ]
+    ],
+    "yazi": "Kredi mi\nçektin?!",
+    "boy": 104,
+    "kuyruk": 0.55,
+    "salla": true,
+    "arka": "gerilim"
+   },
+   {
+    "sure": 1.7,
+    "kim": [
+     [
+      "isil-gulen",
+      0.5,
+      0.76
+     ]
+    ],
+    "yazi": "Yok, menü çektim.\nMenü Bankası!",
+    "kuyruk": 0.6,
+    "efekt": "boing"
+   },
+   {
+    "sure": 1.9,
+    "telefon": true,
+    "yazi": "Hesapta bunlar var:",
+    "yazi_y": 165,
+    "boy": 70,
+    "arka": "mutfak"
+   },
+   {
+    "sure": 2.0,
+    "kim": [
+     [
+      "rifat-yiyor",
+      0.5,
+      0.74
+     ]
+    ],
+    "yazi": "Faizi de yokmuş!",
+    "arka": "sevinc"
+   }
+  ],
+  "gonder": "Akşama fikri olmayana at!"
+ },
+ "2026-12-29-1200-ben-hallederim": {
+  "menu": [
+   [
+    510,
+    "Havuç çorbası"
+   ],
+   [
+    1049,
+    "Nohutlu tavuk yahni"
+   ],
+   [
+    78,
+    "Pancar salatası"
+   ]
+  ],
+  "sahneler": [
+   {
+    "sure": 2.0,
+    "kim": [
+     [
+      "rifat-mutlu",
+      0.5,
+      0.74
+     ]
+    ],
+    "ust": "Bir kocanın en tehlikeli cümlesi:",
+    "yazi": "Yemeği ben\nhallederim!",
+    "boy": 100,
+    "kuyruk": 0.55
+   },
+   {
+    "sure": 1.8,
+    "kim": [
+     [
+      "efe-sasirmis",
+      0.5,
+      0.66
+     ]
+    ],
+    "yazi": "Geçen sefer\nitfaiye gelmişti!",
+    "kuyruk": 0.5,
+    "salla": true,
+    "arka": "gerilim"
+   },
+   {
+    "sure": 1.6,
+    "kim": [
+     [
+      "rifat-yalvaran",
+      0.5,
+      0.74
+     ]
+    ],
+    "yazi": "Bir kere oldu o!",
+    "kuyruk": 0.55,
+    "efekt": "boing"
+   },
+   {
+    "sure": 1.9,
+    "telefon": true,
+    "yazi": "Bu sefer tarifli:",
+    "yazi_y": 165,
+    "boy": 70,
+    "arka": "mutfak"
+   },
+   {
+    "sure": 2.0,
+    "kim": [
+     [
+      "efe-gulen",
+      0.25,
+      0.56,
+      -90
+     ],
+     [
+      "isil-goz-kirpma",
+      0.7,
+      0.74
+     ]
+    ],
+    "konusan": 1,
+    "yazi": "Mutfak yerinde,\nyemek de hazır!",
+    "arka": "sevinc"
+   }
+  ],
+  "etiket": [
+   "Çorba",
+   "Ana yemek",
+   "Salata"
+  ],
+  "gonder": "“Ben hallederim” diyene at!"
+ },
+ "2026-12-30-1200-yine-mi-ayni-yemek": {
+  "menu": [
+   [
+    952,
+    "Beyaz lahana çorbası"
+   ],
+   [
+    527,
+    "Mezgit tava"
+   ],
+   [
+    1027,
+    "Narlı cevizli roka salatası"
+   ]
+  ],
+  "sahneler": [
+   {
+    "sure": 1.9,
+    "kim": [
+     [
+      "efe-ac",
+      0.5,
+      0.68
+     ]
+    ],
+    "ust": "Aynı tencere, üçüncü gün:",
+    "yazi": "Yine mi\naynı yemek?",
+    "kuyruk": 0.5
+   },
+   {
+    "sure": 1.8,
+    "kim": [
+     [
+      "rifat-yiyor",
+      0.5,
+      0.74
+     ]
+    ],
+    "yazi": "Üçüncü gün\ndaha lezzetli olur!",
+    "kuyruk": 0.55,
+    "efekt": "boing"
+   },
+   {
+    "sure": 1.8,
+    "kim": [
+     [
+      "isil-yorgun",
+      0.5,
+      0.76
+     ]
+    ],
+    "yazi": "Aklıma başka\nyemek gelmiyor!",
+    "kuyruk": 0.6,
+    "arka": "soguk"
+   },
+   {
+    "sure": 1.9,
+    "telefon": true,
+    "yazi": "Her güne başka menü:",
+    "yazi_y": 165,
+    "boy": 70,
+    "arka": "mutfak"
+   },
+   {
+    "sure": 2.0,
+    "kim": [
+     [
+      "efe-mutlu",
+      0.5,
+      0.62,
+      -130
+     ]
+    ],
+    "yazi": "Tencere değişti!",
+    "boy": 100,
+    "arka": "sevinc"
+   }
+  ],
+  "etiket": [
+   "Çorba",
+   "Ana yemek",
+   "Salata"
+  ],
+  "gonder": "Üç gün aynı yemeği yiyene at!"
+ },
+ "2026-12-31-1200-yilbasi-misafir": {
+  "menu": [
+   [
+    546,
+    "Bademli saray çorbası"
+   ],
+   [
+    1057,
+    "Fırında hindi but"
+   ],
+   [
+    562,
+    "Kestaneli pilav"
+   ]
+  ],
+  "sahneler": [
+   {
+    "sure": 2.0,
+    "kim": [
+     [
+      "rifat-telefon",
+      0.5,
+      0.74
+     ]
+    ],
+    "ust": "31 Aralık, saat 12:00",
+    "yazi": "Akşama bizdeler,\nsöyledim mi?",
+    "kuyruk": 0.55
+   },
+   {
+    "sure": 1.4,
+    "kim": [
+     [
+      "isil-sasirmis",
+      0.5,
+      0.76
+     ]
+    ],
+    "yazi": "Kaç kişi?!",
+    "boy": 120,
+    "kuyruk": 0.55,
+    "salla": true,
+    "arka": "gerilim"
+   },
+   {
+    "sure": 1.7,
+    "kim": [
+     [
+      "rifat-farketmez",
+      0.5,
+      0.72
+     ]
+    ],
+    "yazi": "Çok değil...\non iki.",
+    "boy": 104,
+    "kuyruk": 0.55,
+    "efekt": "boing"
+   },
+   {
+    "sure": 2.0,
+    "telefon": true,
+    "yazi": "Yılbaşı sofrası hazır:",
+    "yazi_y": 165,
+    "boy": 70,
+    "arka": "mutfak"
+   },
+   {
+    "sure": 2.0,
+    "kim": [
+     [
+      "efe-mutlu",
+      0.2,
+      0.5,
+      -200
+     ],
+     [
+      "isil-tencere",
+      0.52,
+      0.7
+     ],
+     [
+      "rifat-mutlu",
+      0.83,
+      0.62
+     ]
+    ],
+    "konusan": 1,
+    "yazi": "Mutlu yıllar!",
+    "boy": 116,
+    "arka": "sevinc"
+   }
+  ],
+  "etiket": [
+   "Çorba",
+   "Ana yemek",
+   "Pilav"
+  ],
+  "gonder": "Misafiri son anda söyleyene at!"
+ },
+ "2027-01-01-1200-diyete-basladim": {
+  "menu": [
+   [
+    12,
+    "Yoğurtlu ıspanak çorbası"
+   ],
+   [
+    968,
+    "Domatesli mezgit buğulama"
+   ],
+   [
+    996,
+    "Fırında ayva (şekersiz)"
+   ]
+  ],
+  "sahneler": [
+   {
+    "sure": 1.9,
+    "kim": [
+     [
+      "rifat-dusunuyor",
+      0.5,
+      0.74
+     ]
+    ],
+    "ust": "1 Ocak kararları:",
+    "yazi": "Bugün diyete\nbaşladım.",
+    "boy": 100,
+    "kuyruk": 0.55
+   },
+   {
+    "sure": 1.6,
+    "kim": [
+     [
+      "efe-gulen",
+      0.5,
+      0.66
+     ]
+    ],
+    "yazi": "Baba, elindeki ne?",
+    "kuyruk": 0.4
+   },
+   {
+    "sure": 1.8,
+    "kim": [
+     [
+      "rifat-cips",
+      0.5,
+      0.74
+     ]
+    ],
+    "yazi": "Bunlarla\nvedalaşıyorum!",
+    "kuyruk": 0.55,
+    "efekt": "boing",
+    "salla": true
+   },
+   {
+    "sure": 1.9,
+    "telefon": true,
+    "yazi": "Yeni yıla hafif başla:",
+    "yazi_y": 165,
+    "boy": 70,
+    "arka": "mutfak"
+   },
+   {
+    "sure": 2.0,
+    "kim": [
+     [
+      "isil-gulen",
+      0.3,
+      0.74
+     ],
+     [
+      "rifat-yiyor",
+      0.73,
+      0.7
+     ]
+    ],
+    "konusan": 1,
+    "yazi": "Böyle diyete\ncan kurban!",
+    "arka": "sevinc"
+   }
+  ],
+  "gonder": "Pazartesi başlayacak olana at!"
+ },
+ "2027-01-02-1200-yeme-de-yaninda-yat": {
+  "menu": [
+   [
+    955,
+    "Mantarlı tavuk çorbası"
+   ],
+   [
+    556,
+    "Fırında dana incik"
+   ],
+   [
+    929,
+    "Balkabaklı muhallebi"
+   ]
+  ],
+  "sahneler": [
+   {
+    "sure": 1.9,
+    "kim": [
+     [
+      "rifat-yiyor",
+      0.5,
+      0.74
+     ]
+    ],
+    "ust": "Bir yemek ancak böyle övülür:",
+    "yazi": "Yeme de\nyanında yat!",
+    "boy": 104,
+    "kuyruk": 0.5
+   },
+   {
+    "sure": 1.7,
+    "kim": [
+     [
+      "isil-soruyor",
+      0.5,
+      0.76
+     ]
+    ],
+    "yazi": "Bulaşığın yanında mı\nyatacaksın?",
+    "boy": 84,
+    "kuyruk": 0.6
+   },
+   {
+    "sure": 1.6,
+    "kim": [
+     [
+      "rifat-korkmus",
+      0.5,
+      0.74
+     ]
+    ],
+    "yazi": "Ben yemeği\ndemiştim...",
+    "kuyruk": 0.55,
+    "efekt": "boing",
+    "arka": "soguk"
+   },
+   {
+    "sure": 1.9,
+    "telefon": true,
+    "yazi": "Rıfat'a bunu yedirdim:",
+    "yazi_y": 165,
+    "boy": 70,
+    "arka": "mutfak"
+   },
+   {
+    "sure": 2.0,
+    "kim": [
+     [
+      "efe-gulen",
+      0.25,
+      0.56,
+      -90
+     ],
+     [
+      "isil-goz-kirpma",
+      0.7,
+      0.74
+     ]
+    ],
+    "konusan": 1,
+    "yazi": "Yemek benden,\nbulaşık ondan!",
+    "arka": "sevinc"
+   }
+  ],
+  "gonder": "Bulaşık kimdeyse ona at!"
+ },
+ "2027-01-03-1200-komsuda-ne-var": {
+  "menu": [
+   [
+    547,
+    "Ekşili mercimek çorbası"
+   ],
+   [
+    1441,
+    "Kereviz püreli fırın tavuk but"
+   ],
+   [
+    991,
+    "Tarçınlı fırın armut"
+   ]
+  ],
+  "sahneler": [
+   {
+    "sure": 1.9,
+    "kim": [
+     [
+      "efe-ac",
+      0.5,
+      0.68
+     ]
+    ],
+    "ust": "Apartmanda güzel bir koku var:",
+    "yazi": "Komşuda\nyemek var!",
+    "kuyruk": 0.5
+   },
+   {
+    "sure": 1.7,
+    "kim": [
+     [
+      "rifat-sus",
+      0.5,
+      0.72
+     ]
+    ],
+    "yazi": "Ben bi tabak\nuzatayım...",
+    "kuyruk": 0.6,
+    "efekt": "boing"
+   },
+   {
+    "sure": 1.5,
+    "kim": [
+     [
+      "isil-sinirli",
+      0.5,
+      0.76
+     ]
+    ],
+    "yazi": "Otur yerine!",
+    "boy": 116,
+    "kuyruk": 0.6,
+    "salla": true,
+    "arka": "gerilim"
+   },
+   {
+    "sure": 1.9,
+    "telefon": true,
+    "yazi": "Bizde daha iyisi var:",
+    "yazi_y": 165,
+    "boy": 70,
+    "arka": "mutfak"
+   },
+   {
+    "sure": 2.0,
+    "kim": [
+     [
+      "isil-tencere",
+      0.32,
+      0.74
+     ],
+     [
+      "rifat-mutlu",
+      0.75,
+      0.7
+     ]
+    ],
+    "yazi": "Şimdi komşu\nbizi kokluyor!",
+    "arka": "sevinc"
+   }
+  ],
+  "gonder": "Komşuna at, o da baksın!"
+ }
+}

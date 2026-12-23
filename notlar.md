@@ -56,3 +56,12 @@
 - Tutunma: ~4. saniyede yarısı kalıyor, sona ~%13. Kaynak: Reels %73,6, Keşfet %26,1.
 - İzlenme ilk ~3 saatte geldi, sonra düz çizgi.
 - SONRAKİ DENEME (23 Ara sabahı, 12:00'den önce): "Telefona gizli bakış"ı 11,5 sn'den ~8-9 sn'ye indir (araclar/telefon.json: sahneleri kısalt, menü ekranı daha erken gelsin). Takip için son karede "Her gün yeni menü: takip et" yazısı dene.
+
+## 23 Aralık 08:30: 10 günlük stok (Kemal: "her iki sayfa için de videolar üretip stoğa al")
+- Kuyruğa 25 Aralık - 3 Ocak arası her gün 12:00 için 10 aile skeci kondu (9-9,4 sn, 5 sahne). Bu günler için yeni video üretme; sonuçlara göre 4 Ocak sonrasını hazırla.
+- Yeni üretim aracı: araclar/aile.py + araclar/motor.py (10 video birkaç dakikada). Senaryo örneği: araclar/senaryolar-2026-12-25.json. Önizleme: python3 aile.py senaryo.json cikti --kare. Fontlar: npm pack @expo-google-fonts/nunito@0.2.3 ve @expo-google-fonts/lora (yolu NUNITO ortam değişkeni). Çıkan sesi +4,5 dB aç (alimiter ile), hedef -14 LUFS.
+- DEĞİŞENLER: "Kocana at" yazısı yukarı alındı (y 1300-1540). Eskilerde y 1640'taydı; orada Instagram açıklaması üstüne biniyor olabilir, 0 paylaşımın bir sebebi bu olabilir (kanıtlanmadı). Karakterler konuşurken hareket ediyor ve mırıldanıyor, sahne geçişlerinde efekt sesi var. Her skecin gönderme çağrısı farklı.
+- ÖLÇ: "Efe aç" (11,5 sn) ile yenilerin ort. izlenme süresi, sona kalma ve paylaşım sayısı.
+- yayin.py: günde en çok 1 gönderi, hata olursa o turda durur, 36 saati geçen gönderi atlanır. Engel uzarsa kaçanların "zaman" alanını ileri al (yılbaşı ve 1 Ocak skeçleri güne özel, onları kaydırma).
+- Kullanılan yemekler listesine senaryolar-2026-12-25.json içindeki 30 yemek eklendi (2 hafta tekrar yok).
+- NEYSE HALİN: 7 falcı videosu üretildi, bu depoya KONMADI ve paylaşılmadı (fal Reels'leri avukat görüşü beklediği için duruyor). Araç: araclar/fal.py + araclar/sprite.py.
