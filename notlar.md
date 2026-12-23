@@ -65,3 +65,10 @@
 - yayin.py: günde en çok 1 gönderi, hata olursa o turda durur, 36 saati geçen gönderi atlanır. Engel uzarsa kaçanların "zaman" alanını ileri al (yılbaşı ve 1 Ocak skeçleri güne özel, onları kaydırma).
 - Kullanılan yemekler listesine senaryolar-2026-12-25.json içindeki 30 yemek eklendi (2 hafta tekrar yok).
 - NEYSE HALİN: 7 falcı videosu üretildi, bu depoya KONMADI ve paylaşılmadı (fal Reels'leri avukat görüşü beklediği için duruyor). Araç: araclar/fal.py + araclar/sprite.py.
+
+## 23 Aralık 12:40 çalışması
+- Meta API engeli KALKMIŞ. 23:56'daki gece kontrolü hâlâ "API access blocked" vermişti; 12:40'ta tek deneme olarak Yayın elle tetiklendi → "Telefona gizli bakış" 12:41'de paylaşıldı (18212730454334220, https://www.instagram.com/reel/DhSVFvhT0jq/). Kontrol de elle koştu, rapor/2026-12-23.json yazıldı.
+- Zamanlayıcı yine güvenilmez: yayin.yml son 24 saatte schedule ile 3 kez koştu (23:54, 04:14, 10:20 TR); 12:00 civarında hiç koşmadı. Sabah çalışması 12:00'den sonra denk gelirse doğrudan elle tetikle.
+- Sayılar (rapor 12:42): takipçi 4 (değişmedi). Efe aç 1.382 izlenme / 1.181 erişim, 4 beğeni, 1 kayıt, 1 paylaşım (ilk paylaşım ve kayıt). Kocanı kurtar 1.286. Fark etmez 106. Kaydırmalı 11.
+- Kıyas: iki aile skeci ~1.300 tavanında; erişim ilk 3 saatte bitiyor, takip 0-2. İzlenme başına takip ≈ 0. Sorun artık izlenme değil, profile geçiş/takip. 
+- SONRAKİ DENEME: 24 Ara (11,5 sn) ile 25 Ara (9,3 sn, "Kocana at" yukarıda) kıyasla: ort. izlenme süresi, paylaşım. Takip için son karede "Her gün yeni menü: takip et" ifadesi kuyruktaki videolarda var mı bak; yoksa 4 Ocak sonrası üretimde ekle. Kuyruk 3 Ocak'a kadar dolu.
