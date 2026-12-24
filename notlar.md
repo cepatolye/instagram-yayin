@@ -79,3 +79,4 @@
 - Hata yok; yayin.yml son 24 saatte schedule ile 4 kez koştu (17:58, 23:33, 03:43, 09:48 TR) ama 12:00'yi tutturmuyor. 12:15 elle tetikleme görevi kuruldu.
 - Kuyruk: 24, 25, 26 Ara 12:00 hazır (24'ü 11,5 sn; 25-26 9,2-9,3 sn). Kareler kontrol edildi, sorun yok.
 - SONRAKİ DENEME: 25 Ara (9,3 sn, "Kocana at" yukarıda) çıkınca 24 Ara (11,5 sn) ile erişim/paylaşım kıyasla. 1.300 tavanını kırmak için 4 Ocak sonrası üretimde: ilk karede daha sert çatışma (Işıl sinirli + büyük soru), 7 sn'lik sürüm dene; açıklamaya yorum sorusu ekle ("Sizde akşam yemeğine kim karar veriyor?").
+- 12:15: Zamanlayıcı 12:00'de yine koşmadı; elle tetiklendi, "Yemekler benden" 12:15'te paylaşıldı (18034890707875325). Hata yok.
