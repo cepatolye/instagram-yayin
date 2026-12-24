@@ -72,3 +72,10 @@
 - Sayılar (rapor 12:42): takipçi 4 (değişmedi). Efe aç 1.382 izlenme / 1.181 erişim, 4 beğeni, 1 kayıt, 1 paylaşım (ilk paylaşım ve kayıt). Kocanı kurtar 1.286. Fark etmez 106. Kaydırmalı 11.
 - Kıyas: iki aile skeci ~1.300 tavanında; erişim ilk 3 saatte bitiyor, takip 0-2. İzlenme başına takip ≈ 0. Sorun artık izlenme değil, profile geçiş/takip. 
 - SONRAKİ DENEME: 24 Ara (11,5 sn) ile 25 Ara (9,3 sn, "Kocana at" yukarıda) kıyasla: ort. izlenme süresi, paylaşım. Takip için son karede "Her gün yeni menü: takip et" ifadesi kuyruktaki videolarda var mı bak; yoksa 4 Ocak sonrası üretimde ekle. Kuyruk 3 Ocak'a kadar dolu.
+
+## 24 Aralık 10:41 çalışması
+- Rapor (02:50): takipçi 3 (4'ten 1 düştü). Telefona gizli bakış (23 Ara, 11,5 sn) 1.304 izlenme / 992 erişim, 11 beğeni, 0 kayıt, 0 paylaşım. Efe aç 1.384 / 1.184, 1 kayıt, 1 paylaşım. Kocanı kurtar 1.289. Hesap: günlük erişim 2.215, profil ziyareti 6, bağlantı tıklaması 2.
+- Kıyas: üç aile skeci de ~1.300 tavanında. Telefona gizli bakış beğenide en iyi (11; diğerleri 4-7) ama erişimi en düşük (992) ve paylaşım 0. İzlenme başına takip hâlâ ~0; 6 profil ziyaretinden 0 takip → profil/biyografi takip ettirmiyor olabilir (kanıtlanmadı, profil API'den görülmüyor).
+- Hata yok; yayin.yml son 24 saatte schedule ile 4 kez koştu (17:58, 23:33, 03:43, 09:48 TR) ama 12:00'yi tutturmuyor. 12:15 elle tetikleme görevi kuruldu.
+- Kuyruk: 24, 25, 26 Ara 12:00 hazır (24'ü 11,5 sn; 25-26 9,2-9,3 sn). Kareler kontrol edildi, sorun yok.
+- SONRAKİ DENEME: 25 Ara (9,3 sn, "Kocana at" yukarıda) çıkınca 24 Ara (11,5 sn) ile erişim/paylaşım kıyasla. 1.300 tavanını kırmak için 4 Ocak sonrası üretimde: ilk karede daha sert çatışma (Işıl sinirli + büyük soru), 7 sn'lik sürüm dene; açıklamaya yorum sorusu ekle ("Sizde akşam yemeğine kim karar veriyor?").
