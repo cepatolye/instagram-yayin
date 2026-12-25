@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-25T02:44+03:00",
+ "zaman": "2026-12-25T10:42+03:00",
  "ben": {
   "id": "122099296977592496",
   "name": "yayinci"
@@ -239,8 +239,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.facebook.com/v27.0/17841480877639396/insights?metric=reach%2Cprofile_views%2Cwebsite_clicks%2Caccounts_engaged&period=day&metric_type=total_value&since=1797810275&until=1797983075",
-   "next": "https://graph.facebook.com/v27.0/17841480877639396/insights?metric=reach%2Cprofile_views%2Cwebsite_clicks%2Caccounts_engaged&period=day&metric_type=total_value&since=1798155877&until=1798328677"
+   "previous": "https://graph.facebook.com/v27.0/17841480877639396/insights?metric=reach%2Cprofile_views%2Cwebsite_clicks%2Caccounts_engaged&period=day&metric_type=total_value&since=1797838985&until=1798011785",
+   "next": "https://graph.facebook.com/v27.0/17841480877639396/insights?metric=reach%2Cprofile_views%2Cwebsite_clicks%2Caccounts_engaged&period=day&metric_type=total_value&since=1798184587&until=1798357387"
   }
  }
 }
