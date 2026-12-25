@@ -80,3 +80,10 @@
 - Kuyruk: 24, 25, 26 Ara 12:00 hazır (24'ü 11,5 sn; 25-26 9,2-9,3 sn). Kareler kontrol edildi, sorun yok.
 - SONRAKİ DENEME: 25 Ara (9,3 sn, "Kocana at" yukarıda) çıkınca 24 Ara (11,5 sn) ile erişim/paylaşım kıyasla. 1.300 tavanını kırmak için 4 Ocak sonrası üretimde: ilk karede daha sert çatışma (Işıl sinirli + büyük soru), 7 sn'lik sürüm dene; açıklamaya yorum sorusu ekle ("Sizde akşam yemeğine kim karar veriyor?").
 - 12:15: Zamanlayıcı 12:00'de yine koşmadı; elle tetiklendi, "Yemekler benden" 12:15'te paylaşıldı (18034890707875325). Hata yok.
+
+## 25 Aralık 10:41 çalışması
+- Rapor (elle kontrol, 10:42): takipçi 3. "Yemekler benden" (24 Ara, 11,5 sn, 12:15'te elle) 22 saatte yalnız 123 izlenme / 110 erişim, 2 beğeni, 1 paylaşım, 0 kayıt. Telefona gizli bakış 1.331 / 1.019. Efe aç 1.385 / 1.185. Hesap günlük erişim 1.121.
+- Kıyas: üçüncü aile skeci ~1.300 yerine 123'te kaldı (yazılı kart seviyesi). Paylaşma saati ve süre öncekilerle aynıydı; fark içerik/ilk kare olabilir ya da Instagram aynı kalıbı (aynı karakter, aynı düzen) art arda az dağıtıyor olabilir (kanıtlanmadı). 
+- Hata yok. yayin.yml son 24 saatte schedule ile 4 kez koştu (17:27, 23:12, 03:20, 09:31 TR), 12:00'yi yine tutturmuyor → 12:15 elle tetikleme görevi kuruldu.
+- Kuyruk 3 Ocak'a kadar dolu (25-27 Ara hazır, aile.py ile 9,2-9,4 sn).
+- SONRAKİ DENEME: 25 Ara "Ocakta yemeğim var" (yeni motor, 9,3 sn, farklı ilk kare) 123 mü 1.300 mü? 123 civarı kalırsa sorun kalıp tekrarı: 4 Ocak sonrası üretimde ilk kareyi tamamen değiştir (yakın çekim tek yüz + dev soru), arka planı ve renk düzenini skeçten skece değiştir, 7 sn'lik sürüm dene.
