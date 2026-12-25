@@ -87,3 +87,4 @@
 - Hata yok. yayin.yml son 24 saatte schedule ile 4 kez koştu (17:27, 23:12, 03:20, 09:31 TR), 12:00'yi yine tutturmuyor → 12:15 elle tetikleme görevi kuruldu.
 - Kuyruk 3 Ocak'a kadar dolu (25-27 Ara hazır, aile.py ile 9,2-9,4 sn).
 - SONRAKİ DENEME: 25 Ara "Ocakta yemeğim var" (yeni motor, 9,3 sn, farklı ilk kare) 123 mü 1.300 mü? 123 civarı kalırsa sorun kalıp tekrarı: 4 Ocak sonrası üretimde ilk kareyi tamamen değiştir (yakın çekim tek yüz + dev soru), arka planı ve renk düzenini skeçten skece değiştir, 7 sn'lik sürüm dene.
+- 12:15: Zamanlayıcı 12:00'de yine koşmadı; elle tetiklendi, "Ocakta yemeğim var" 12:16'da paylaşıldı (18121735361144057). Hata yok.
