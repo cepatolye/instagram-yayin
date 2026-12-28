@@ -88,3 +88,10 @@
 - Kuyruk 3 Ocak'a kadar dolu (25-27 Ara hazır, aile.py ile 9,2-9,4 sn).
 - SONRAKİ DENEME: 25 Ara "Ocakta yemeğim var" (yeni motor, 9,3 sn, farklı ilk kare) 123 mü 1.300 mü? 123 civarı kalırsa sorun kalıp tekrarı: 4 Ocak sonrası üretimde ilk kareyi tamamen değiştir (yakın çekim tek yüz + dev soru), arka planı ve renk düzenini skeçten skece değiştir, 7 sn'lik sürüm dene.
 - 12:15: Zamanlayıcı 12:00'de yine koşmadı; elle tetiklendi, "Ocakta yemeğim var" 12:16'da paylaşıldı (18121735361144057). Hata yok.
+
+## 28 Aralık 10:41 çalışması (gerçekte 13:11 TR'de koştu)
+- Rapor (02:13): takipçi 4, gönderi 12. Ekmek alayım mı (27 Ara, 15:00'te çıktı) 396 izlenme / 316 erişim, 2 beğeni, 0 kayıt/paylaşım. Market faciası (26 Ara, 13:32) 123 / 105, 0 etkileşim. Ocakta yemeğim var 144. Yemekler benden 123. Telefona gizli bakış 1.334. 
+- Kıyas: 24 Ara'dan beri aile skeçleri 123-144'te; 27 Ara 396 ile 3x toparladı. Tek fark gözüken: paylaşım saati 15:00 (öğlen değil) ve "kaçan koca" çatışması. Saatin etkisi kanıtlanmadı; 12:00 kuralı Kemal'in, değiştirmiyorum.
+- Hata yok. Bugünkü Menü Bankası schedule ile 12:39'da paylaşıldı (18353976316262140). yayin.yml son 24 saatte schedule ile 4 kez koştu (01:04, 05:02, 12:39 TR...), 12:00'yi tam tutturmuyor ama gün içinde yakalıyor.
+- Kuyruk 3 Ocak'a kadar dolu (29-30 Ara hazır). 26-27 Ara notları yazılmamış.
+- SONRAKİ DENEME: 4 Ocak sonrası üretimde 25 Ara'daki planı uygula (yakın çekim tek yüz + dev soru ilk karede, farklı arka plan/renk, 7 sn sürüm) ve "kaçan koca" tipi çatışmayı ağırlıkla kullan. Menü Bankası'nın sayısını yarın 396 ile kıyasla.
